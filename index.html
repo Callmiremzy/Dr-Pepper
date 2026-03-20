@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REBEL POP | The Bold Beverage Experience</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style/index.css">
+    <script src="script/java.js" defer></script>
+</head>
+<body>
+
+    <!-- Loading Animation -->
+    <div id="loader">
+        <div class="loader-logo">REBEL POP</div>
+        <div class="loader-fizz">
+            <div class="fizz-dot"></div>
+            <div class="fizz-dot"></div>
+            <div class="fizz-dot"></div>
+        </div>
+    </div>
+
+    <!-- Sticky Navigation -->
+    <header id="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">REBEL POP</a>
+            <ul class="nav-links">
+                <li><a href="#products">Flavors</a></li>
+                <li><a href="#story">Our Story</a></li>
+                <li><a href="#interactive">Experience</a></li>
+                <li><a href="#cta" class="btn btn-primary" style="color: white;">Shop Now</a></li>
+            </ul>
+            <button class="hamburger" aria-label="Menu">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero">
+        <div class="fizz-container" id="fizz-bg"></div>
+        <div class="container hero-content">
+            <div class="hero-text animate-on-scroll">
+                <h1>Unleash The <span>Bold Rebellion.</span></h1>
+                <p>23 fiercely unique flavors blended into one unapologetic experience. Zero compromises. Maximum taste.</p>
+                <div style="display: flex; gap: 1rem; flex-wrap: wrap;">
+                    <a href="#cta" class="btn btn-primary">Get Yours Now</a>
+                    <a href="#products" class="btn btn-outline">Explore Flavors</a>
+                </div>
+            </div>
+            <div class="hero-image animate-on-scroll" style="transition-delay: 0.2s;">
+                <div class="hero-glow"></div>
+                <!-- Premium Mockup Placeholder -->
+                <img src="https://images.unsplash.com/photo-1622483767028-3f66f32aef97?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Rebel Pop Original Can" style="border-radius: 20px; object-fit: cover; height: 500px; width: 300px; box-shadow: inset 0 0 20px rgba(0,0,0,0.5);">
+            </div>
+        </div>
+    </section>
+
+    <!-- Social Proof / Trust -->
+    <section id="social-proof">
+        <div class="container">
+            <div class="stats-grid animate-on-scroll">
+                <div class="stat-item">
+                    <h3>50M+</h3>
+                    <p>Cans Crushed Annually</p>
+                </div>
+                <div class="stat-item">
+                    <h3>4.9/5</h3>
+                    <p>Over 100k Verified Reviews</p>
+                </div>
+                <div class="stat-item">
+                    <h3>23</h3>
+                    <p>Secret Flavor Notes</p>
+                </div>
+            </div>
+        </div>
+        <div class="marquee-wrapper">
+            <div class="marquee-content">
+                <span class="marquee-item">"THE ONLY SODA I DRINK." - VICE</span>
+                <span class="marquee-item">•</span>
+                <span class="marquee-item">"A FLAVOR REVOLUTION." - COMPLEX</span>
+                <span class="marquee-item">•</span>
+                <span class="marquee-item">"GEN Z'S NEW OBSESSION." - FORBES</span>
+                <span class="marquee-item">•</span>
+                <span class="marquee-item">"THE ONLY SODA I DRINK." - VICE</span>
+                <span class="marquee-item">•</span>
+                <span class="marquee-item">"A FLAVOR REVOLUTION." - COMPLEX</span>
+                <span class="marquee-item">•</span>
+                <span class="marquee-item">"GEN Z'S NEW OBSESSION." - FORBES</span>
+            </div>
+            <!-- Duplicate for seamless loop -->
+            <div class="marquee-content" aria-hidden="true">
+                <span class="marquee-item">"THE ONLY SODA I DRINK." - VICE</span>
+                <span class="marquee-item">•</span>
+                <span class="marquee-item">"A FLAVOR REVOLUTION." - COMPLEX</span>
+                <span class="marquee-item">•</span>
+                <span class="marquee-item">"GEN Z'S NEW OBSESSION." - FORBES</span>
+                <span class="marquee-item">•</span>
+                <span class="marquee-item">"THE ONLY SODA I DRINK." - VICE</span>
+                <span class="marquee-item">•</span>
+                <span class="marquee-item">"A FLAVOR REVOLUTION." - COMPLEX</span>
+                <span class="marquee-item">•</span>
+                <span class="marquee-item">"GEN Z'S NEW OBSESSION." - FORBES</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Showcase -->
+    <section id="products">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <h2>Choose Your Vibe</h2>
+                <p>Classic heritage or wild new frontiers. Pick your poison.</p>
+            </div>
+            <div class="product-grid">
+                <!-- Product 1 -->
+                <div class="product-card animate-on-scroll">
+                    <div class="product-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1622483767028-3f66f32aef97?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="The Original" style="border-radius: 10px;">
+                    </div>
+                    <div class="product-info">
+                        <h3>The Original</h3>
+                        <p>The undefeated 23-flavor blend. Spicy, sweet, and impossible to duplicate.</p>
+                        <button class="btn btn-outline" style="width: 100%;">Add to Cart</button>
+                    </div>
+                </div>
+                <!-- Product 2 -->
+                <div class="product-card animate-on-scroll" style="transition-delay: 0.1s;">
+                    <div class="product-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1556881286-fc6915169721?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Midnight Cherry" style="border-radius: 10px; filter: hue-rotate(280deg);">
+                    </div>
+                    <div class="product-info">
+                        <h3>Midnight Cherry</h3>
+                        <p>A darker, bolder twist. Deep black cherry mixed with our classic bite.</p>
+                        <button class="btn btn-outline" style="width: 100%;">Add to Cart</button>
+                    </div>
+                </div>
+                <!-- Product 3 -->
+                <div class="product-card animate-on-scroll" style="transition-delay: 0.2s;">
+                    <div class="product-img-wrapper">
+                        <img src="https://images.unsplash.com/photo-1622483767028-3f66f32aef97?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Vanilla Drift" style="border-radius: 10px; filter: sepia(0.8) hue-rotate(10deg);">
+                    </div>
+                    <div class="product-info">
+                        <h3>Vanilla Drift</h3>
+                        <p>Smooth Madagascar vanilla riding perfectly over the original spicy kick.</p>
+                        <button class="btn btn-outline" style="width: 100%;">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Brand Story -->
+    <section id="story">
+        <div class="container story-container">
+            <div class="story-image animate-on-scroll">
+                <img src="image/friends soda.jpg" alt="Friends drinking soda">
+            </div>
+            <div class="story-content animate-on-scroll" style="transition-delay: 0.2s;">
+                <h2>Born Different.</h2>
+                <p>Created by a renegade pharmacist in 1885, we didn't want to be a cola. We didn't want to be a root beer. We wanted to be something nobody could put in a box.</p>
+                <p>Today, REBEL POP represents the misfits, the creators, and those who demand more flavor out of life. Crafted with pure cane sugar and real attitude.</p>
+                <a href="#interactive" class="btn btn-outline" style="color: white; border-color: white; margin-top: 1rem;">Discover The Vibe</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience">
+        <div class="container">
+            <div class="section-header animate-on-scroll">
+                <h2>Why Drink The Rebellion?</h2>
+            </div>
+            <div class="features-grid">
+                <div class="feature-item animate-on-scroll">
+                    <div class="feature-icon">🔥</div>
+                    <h3>Explosive Taste</h3>
+                    <p>A proprietary blend of 23 distinct fruit and spice flavors that hits different every time.</p>
+                </div>
+                <div class="feature-item animate-on-scroll" style="transition-delay: 0.1s;">
+                    <div class="feature-icon">🌿</div>
+                    <h3>Pure Ingredients</h3>
+                    <p>Made with real cane sugar and natural extracts. No high-fructose corn syrup compromises here.</p>
+                </div>
+                <div class="feature-item animate-on-scroll" style="transition-delay: 0.2s;">
+                    <div class="feature-icon">⚡</div>
+                    <h3>Unmatched Vibe</h3>
+                    <p>It’s not just a beverage; it’s a lifestyle choice for those who refuse to be ordinary.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Section (Vanilla JS Logic) -->
+    <section id="interactive">
+        <div class="container animate-on-scroll">
+            <h2>Find Your Flavor Profile</h2>
+            <p>Select your mood and let us match your perfect drop.</p>
+            
+            <div class="flavor-selector">
+                <button class="flavor-btn active" data-flavor="original">Classic & Bold</button>
+                <button class="flavor-btn" data-flavor="cherry">Dark & Sweet</button>
+                <button class="flavor-btn" data-flavor="vanilla">Smooth & Chill</button>
+            </div>
+
+            <div class="flavor-display">
+                <div class="display-img">
+                    <img id="flavor-image" src="https://images.unsplash.com/photo-1622483767028-3f66f32aef97?ixlib=rb-4.0.3&auto=format&fit=crop&w=400&q=80" alt="Original Flavor" style="border-radius: 10px; filter: drop-shadow(0 20px 30px rgba(0,0,0,0.5));">
+                </div>
+                <div class="display-info">
+                    <h3 id="flavor-title">The Original</h3>
+                    <p id="flavor-desc" style="font-size: 1.1rem; color: #CCC; margin-bottom: 2rem;">The perfect balance of 23 flavors for those who respect the classics but live on the edge.</p>
+                    <button class="btn btn-primary">Grab a 12-Pack</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Primary CTA -->
+    <section id="cta">
+        <div class="container cta-content animate-on-scroll">
+            <div class="urgency-badge">🔥 Limited Time: Free Shipping on 24-Packs</div>
+            <h2>Ready to Join?</h2>
+            <p>Stock your fridge with the ultimate bold refreshment today.</p>
+            <button class="btn btn-primary" style="background: var(--white); color: var(--primary); font-size: 1.2rem; padding: 1.2rem 3rem;">Order Now</button>
+        </div>
+    </section>
+
+    <!-- Email Capture -->
+    <section id="newsletter">
+        <div class="container newsletter-box animate-on-scroll">
+            <h2>Get 15% Off Your First Stash</h2>
+            <p>Join the inner circle for exclusive drops, wild merch, and VIP discounts.</p>
+            <form class="form-group" onsubmit="event.preventDefault(); alert('Welcome to the Rebellion!');">
+                <input type="email" placeholder="Enter your email address..." required>
+                <button type="submit" class="btn btn-primary">Claim Offer</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <h2>REBEL POP</h2>
+                    <p style="color: #AAA;">Reinventing the soda experience for the bold, the brave, and the thirsty.</p>
+                    <div class="social-icons">
+                        <a href="#" class="social-icon">Ig</a>
+                        <a href="#" class="social-icon">Tt</a>
+                        <a href="#" class="social-icon">Tw</a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Shop</h4>
+                    <ul>
+                        <li><a href="#">All Products</a></li>
+                        <li><a href="#">Limited Editions</a></li>
+                        <li><a href="#">Merch</a></li>
+                        <li><a href="#">Find a Store</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>About</h4>
+                    <ul>
+                        <li><a href="#">Our Story</a></li>
+                        <li><a href="#">Ingredients</a></li>
+                        <li><a href="#">Careers</a></li>
+                        <li><a href="#">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Legal</h4>
+                    <ul>
+                        <li><a href="#">Terms of Service</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Shipping Info</a></li>
+                        <li><a href="#">Returns</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 Callmiremzy Rebel Pop Beverage Co. All rights reserved. Drink Responsibly (But Loudly).</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>
